@@ -95,13 +95,6 @@ export const imovelDetails: Record<string, ImovelDetail> = {
       "Alto-falantes instalados no living e na área da piscina, além de esperas de som em todas as suítes",
     ],
   },
-  "cobertura-duplex-madureira": {
-    photos: [],
-    description:
-      "Cobertura duplex semimobiliada no bairro Madureira, em Caxias do Sul: 145,35 m² de área privativa, 3 quartos (1 suíte), varandas e 2 vagas de garagem. Espaço, conforto e estilo.",
-    details: ["Cobertura duplex semimobiliada", "145,35 m² de área privativa", "3 dormitórios (1 suíte)", "Varandas", "2 vagas de garagem"],
-    mapQuery: "Madureira, Caxias do Sul - RS",
-  },
   "apartamento-via-condotti": {
     photos: [],
     description:
